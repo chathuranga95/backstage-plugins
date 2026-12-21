@@ -199,7 +199,7 @@ export const BuildWithParamsDialog = ({
       }
 
       // 2. Fetch all secrets for the namespace
-      const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+      const baseUrl = await discoveryApi.getBaseUrl('openriti');
       const response = await fetchApi.fetch(
         `${baseUrl}/secrets?namespaceName=${encodeURIComponent(namespace)}`,
       );

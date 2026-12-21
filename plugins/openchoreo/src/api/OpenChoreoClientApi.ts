@@ -1537,7 +1537,7 @@ export interface OpenChoreoClientApi {
 
   /**
    * Creates a short-lived exec session. The returned sessionId can be used to
-   * open a WebSocket connection at /api/openchoreo/exec/ws?sessionId=<id>
+   * open a WebSocket connection at /api/openriti/exec/ws?sessionId=<id>
    * within the next 30 seconds.
    *
    * podName/containerName target a specific pod and container (e.g. when

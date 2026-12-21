@@ -54,7 +54,7 @@ export const useCellEnvironments = (
     ],
     async () => {
       const baseUrl = await discoveryApi.getBaseUrl(
-        'openchoreo-observability-backend',
+        'openriti-observability-backend',
       );
       return Promise.all(
         baseEnvs.map(async env => {

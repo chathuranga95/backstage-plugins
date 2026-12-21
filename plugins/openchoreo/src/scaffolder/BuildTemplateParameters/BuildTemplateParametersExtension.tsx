@@ -82,7 +82,7 @@ export const BuildTemplateParameters = ({
       setLoading(true);
 
       try {
-        const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+        const baseUrl = await discoveryApi.getBaseUrl('openriti');
         // Use fetchApi which automatically injects Backstage + IDP tokens
         const response = await fetchApi.fetch(
           `${baseUrl}/build-templates?namespaceName=${encodeURIComponent(

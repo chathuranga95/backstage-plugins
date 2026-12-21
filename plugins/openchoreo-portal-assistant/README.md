@@ -95,14 +95,14 @@ openchoreo repo), not to this plugin.
 ## Backend
 
 The frontend talks to the `portal-assistant` service in the OpenRiti
-control plane through the **`openchoreo-portal-assistant-backend`** Node plugin
+control plane through the **`openriti-portal-assistant-backend`** Node plugin
 (see `plugins/openchoreo-portal-assistant-backend/`), which runs inside the
 Backstage backend Express process and forwards requests upstream.
 
 This matches the shape of the other OpenRiti plugins
 (`openchoreo-ci`, `openchoreo-observability`, `openchoreo-workflows`)
 that all pair a frontend with a `*-backend` plugin resolved via
-`discoveryApi.getBaseUrl('openchoreo-*-backend')`.
+`discoveryApi.getBaseUrl('openriti-*-backend')`.
 
 Configure the upstream in `app-config.yaml`:
 

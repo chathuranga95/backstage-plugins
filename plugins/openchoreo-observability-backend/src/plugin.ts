@@ -15,7 +15,7 @@ import { openChoreoTokenServiceRef } from '@openchoreo/openchoreo-auth';
  * @public
  */
 export const openchoreoObservabilityBackendPlugin = createBackendPlugin({
-  pluginId: 'openchoreo-observability-backend',
+  pluginId: 'openriti-observability-backend',
   register(env) {
     env.registerInit({
       deps: {

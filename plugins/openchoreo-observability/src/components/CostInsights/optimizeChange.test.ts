@@ -17,7 +17,7 @@ const okResponse = (body: unknown) =>
 
 describe('resolveReleaseBindingName', () => {
   const base = {
-    openchoreoBaseUrl: 'http://backend/api/openchoreo',
+    openchoreoBaseUrl: 'http://backend/api/openriti',
     namespaceName: 'default',
     projectName: 'demo',
     componentName: 'ad',
@@ -184,7 +184,7 @@ describe('buildOptimizeChange', () => {
 
 describe('fetchBindingInfoByEnv', () => {
   const base = {
-    openchoreoBaseUrl: 'http://backend/api/openchoreo',
+    openchoreoBaseUrl: 'http://backend/api/openriti',
     namespaceName: 'default',
     projectName: 'demo',
     componentName: 'ad',

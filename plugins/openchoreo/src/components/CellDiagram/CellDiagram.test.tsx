@@ -132,7 +132,7 @@ jest.mock('@openchoreo/backstage-plugin-react', () => {
         }
         (async () => {
           try {
-            const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+            const baseUrl = await discoveryApi.getBaseUrl('openriti');
             const res = await fetchApi.fetch(
               `${baseUrl}/deployment-pipeline?projectName=${projectName}&namespaceName=${namespaceName}`,
             );

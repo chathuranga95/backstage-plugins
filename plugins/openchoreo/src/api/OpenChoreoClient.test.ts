@@ -1,7 +1,7 @@
 import { OpenChoreoClient } from './OpenChoreoClient';
 import type { CreateSecretRequest } from './OpenChoreoClientApi';
 
-const BASE_URL = 'http://backend/api/openchoreo';
+const BASE_URL = 'http://backend/api/openriti';
 
 function makeJsonResponse(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), {

@@ -13,7 +13,7 @@ export async function fetchReleaseLineResource(
   fetchApi: FetchApi,
   ref: ReleaseLineRef,
 ): Promise<ReleaseLineResource> {
-  const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+  const baseUrl = await discoveryApi.getBaseUrl('openriti');
   const params = new URLSearchParams({ ...ref });
   const response = await fetchApi.fetch(
     `${baseUrl}/release-line?${params.toString()}`,
@@ -31,7 +31,7 @@ export async function updateReleaseLineResource(
   ref: ReleaseLineRef,
   releaseLine: ReleaseLineResource,
 ): Promise<ReleaseLineResource> {
-  const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+  const baseUrl = await discoveryApi.getBaseUrl('openriti');
   const response = await fetchApi.fetch(`${baseUrl}/release-line`, {
     method: 'PUT',
     headers: { 'Content-Type': 'application/json' },

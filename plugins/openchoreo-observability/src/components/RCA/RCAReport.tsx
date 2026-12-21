@@ -41,7 +41,7 @@ const RCAReportContent = () => {
   const [backendBaseUrl, setBackendBaseUrl] = useState<string | undefined>();
   useEffect(() => {
     discoveryApi
-      .getBaseUrl('openchoreo-observability-backend')
+      .getBaseUrl('openriti-observability-backend')
       .then(setBackendBaseUrl)
       .catch(() => {});
   }, [discoveryApi]);

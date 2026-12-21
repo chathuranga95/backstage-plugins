@@ -13,7 +13,7 @@ export async function triggerReleaseLineBuild(
     releaseLine: string;
   },
 ): Promise<void> {
-  const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+  const baseUrl = await discoveryApi.getBaseUrl('openriti');
   const response = await fetchApi.fetch(`${baseUrl}/release-line-builds`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },

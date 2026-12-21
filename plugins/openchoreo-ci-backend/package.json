@@ -17,7 +17,7 @@
   },
   "backstage": {
     "role": "backend-plugin",
-    "pluginId": "openchoreo-ci-backend",
+    "pluginId": "openriti-ci-backend",
     "pluginPackages": [
       "@openchoreo/backstage-plugin-openchoreo-ci-backend"
     ]

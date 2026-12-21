@@ -92,14 +92,14 @@ interface ForwardCtx {
 }
 
 /**
- * Routes registered by this plugin (mounted at /api/openchoreo-portal-assistant-backend):
+ * Routes registered by this plugin (mounted at /api/openriti-portal-assistant-backend):
  *
  *   POST  /api/v1alpha1/portal-assistant/chat       (streaming ndjson)
  *   POST  /api/v1alpha1/portal-assistant/warmup     (small JSON, 202)
  *   POST  /api/v1alpha1/portal-assistant/chat/confirm  (small JSON)
  *
  * The frontend's ``PortalAssistantClient`` calls
- * ``discoveryApi.getBaseUrl('openchoreo-portal-assistant-backend') + '/api/v1alpha1/portal-assistant/...'``;
+ * ``discoveryApi.getBaseUrl('openriti-portal-assistant-backend') + '/api/v1alpha1/portal-assistant/...'``;
  * the forwarder appends the same suffix to ``targetUrl`` (the upstream
  * portal-assistant service exposes its routes at the same prefix).
  */

@@ -2,7 +2,7 @@
 
 The core Backstage **backend** plugin for [OpenRiti](https://openriti.dev).
 
-It mounts at `/api/openchoreo` and serves the OpenRiti control plane to the
+It mounts at `/api/openriti` and serves the OpenRiti control plane to the
 OpenRiti frontend plugins — projects, components, environments, deployments,
 promotions, workload configuration, secrets, and access control — attaching the
 caller's identity provider token to each upstream call.

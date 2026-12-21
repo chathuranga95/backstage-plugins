@@ -98,7 +98,7 @@ export function useExecSession(): UseExecSessionResult {
       // not leave the hook stuck in 'connecting' (unhandled rejection).
       let ws: WebSocket;
       try {
-        const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+        const baseUrl = await discoveryApi.getBaseUrl('openriti');
         const wsUrl = `${baseUrl.replace(
           /^http/,
           'ws',

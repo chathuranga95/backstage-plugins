@@ -67,7 +67,7 @@ export class OpenChoreoCiClient implements OpenChoreoCiClientApi {
       params?: Record<string, string>;
     },
   ): Promise<T> {
-    const baseUrl = await this.discovery.getBaseUrl('openchoreo-ci-backend');
+    const baseUrl = await this.discovery.getBaseUrl('openriti-ci-backend');
     const url = new URL(`${baseUrl}${endpoint}`);
 
     if (options?.params) {
@@ -166,7 +166,7 @@ export class OpenChoreoCiClient implements OpenChoreoCiClientApi {
       );
     }
 
-    const baseUrl = await this.discovery.getBaseUrl('openchoreo-ci-backend');
+    const baseUrl = await this.discovery.getBaseUrl('openriti-ci-backend');
     const url = new URL(`${baseUrl}/workflow-run-logs`);
 
     url.searchParams.set('namespaceName', namespaceName);
@@ -211,7 +211,7 @@ export class OpenChoreoCiClient implements OpenChoreoCiClientApi {
       );
     }
 
-    const baseUrl = await this.discovery.getBaseUrl('openchoreo-ci-backend');
+    const baseUrl = await this.discovery.getBaseUrl('openriti-ci-backend');
     const url = new URL(`${baseUrl}/workflow-run-events`);
 
     url.searchParams.set('namespaceName', namespaceName);

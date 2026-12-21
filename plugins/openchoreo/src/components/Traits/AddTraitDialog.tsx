@@ -153,7 +153,7 @@ export const AddTraitDialog: React.FC<AddTraitDialogProps> = ({
       setError(null);
 
       try {
-        const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+        const baseUrl = await discoveryApi.getBaseUrl('openriti');
 
         const schemaUrl =
           selectedTraitKind === 'ClusterTrait'

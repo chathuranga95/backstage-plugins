@@ -19,7 +19,7 @@ import { GenericWorkflowService } from './services/GenericWorkflowService';
  * @public
  */
 export const openchoreoWorkflowsBackendPlugin = createBackendPlugin({
-  pluginId: 'openchoreo-workflows-backend',
+  pluginId: 'openriti-workflows-backend',
   register(env) {
     env.registerInit({
       deps: {

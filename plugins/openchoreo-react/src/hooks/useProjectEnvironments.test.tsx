@@ -154,7 +154,7 @@ describe('useProjectEnvironments', () => {
     renderHookWithApis();
     await waitFor(() => expect(mockFetchApi.fetch).toHaveBeenCalled());
 
-    expect(mockDiscoveryApi.getBaseUrl).toHaveBeenCalledWith('openchoreo');
+    expect(mockDiscoveryApi.getBaseUrl).toHaveBeenCalledWith('openriti');
     const url = mockFetchApi.fetch.mock.calls[0][0] as string;
     expect(url).toContain('/deployment-pipeline?');
     expect(url).toContain('projectName=proj-1');

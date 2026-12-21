@@ -87,7 +87,7 @@ async function fetchSecretReferences(
   }
 
   const backendUrl = new URL(
-    `${await discovery.getBaseUrl('openchoreo')}/secret-references`,
+    `${await discovery.getBaseUrl('openriti')}/secret-references`,
   );
 
   const params = new URLSearchParams({

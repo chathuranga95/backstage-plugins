@@ -86,7 +86,7 @@ const mockDiscoveryApi = {
   getBaseUrl: jest
     .fn()
     .mockResolvedValue(
-      'http://localhost:7007/api/openchoreo-observability-backend',
+      'http://localhost:7007/api/openriti-observability-backend',
     ),
 };
 

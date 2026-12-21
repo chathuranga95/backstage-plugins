@@ -340,7 +340,7 @@ export class OpenChoreoClient implements OpenChoreoClientApi {
       params?: Record<string, string>;
     },
   ): Promise<T> {
-    const baseUrl = await this.discovery.getBaseUrl('openchoreo');
+    const baseUrl = await this.discovery.getBaseUrl('openriti');
     const url = new URL(`${baseUrl}${endpoint}`);
 
     if (options?.params) {

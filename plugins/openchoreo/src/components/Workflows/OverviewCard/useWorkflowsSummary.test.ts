@@ -61,7 +61,7 @@ function renderUseWorkflowsSummary() {
 beforeEach(() => {
   jest.clearAllMocks();
   mockDiscoveryApi.getBaseUrl.mockImplementation(async (id: string) =>
-    id === 'openchoreo-workflows-backend'
+    id === 'openriti-workflows-backend'
       ? 'http://localhost/workflows'
       : 'http://localhost/openchoreo',
   );

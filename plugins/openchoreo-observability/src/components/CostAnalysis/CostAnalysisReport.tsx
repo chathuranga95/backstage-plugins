@@ -46,7 +46,7 @@ const CostAnalysisReportContent = () => {
   const [discoveryError, setDiscoveryError] = useState<string | undefined>();
   useEffect(() => {
     discoveryApi
-      .getBaseUrl('openchoreo-observability-backend')
+      .getBaseUrl('openriti-observability-backend')
       .then(setBackendBaseUrl)
       .catch((err: unknown) => {
         // eslint-disable-next-line no-console

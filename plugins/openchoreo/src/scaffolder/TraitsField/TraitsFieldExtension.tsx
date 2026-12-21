@@ -287,7 +287,7 @@ export const TraitsField = ({
       setError(null);
 
       try {
-        const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+        const baseUrl = await discoveryApi.getBaseUrl('openriti');
         const allItems: TraitListItem[] = [];
 
         // Fetch namespace-scoped traits if needed
@@ -387,7 +387,7 @@ export const TraitsField = ({
     setError(null);
 
     try {
-      const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+      const baseUrl = await discoveryApi.getBaseUrl('openriti');
 
       let response: Response;
       if (isClusterTrait) {

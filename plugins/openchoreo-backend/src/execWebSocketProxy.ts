@@ -191,7 +191,7 @@ export function registerExecWebSocketProxy(
 
   server.on('upgrade', (req, socket, head) => {
     const url = new URL(req.url ?? '/', 'http://localhost');
-    if (url.pathname === '/api/openchoreo/exec/ws') {
+    if (url.pathname === '/api/openriti/exec/ws') {
       wss.handleUpgrade(req, socket, head, ws => {
         wss.emit('connection', ws, req);
       });

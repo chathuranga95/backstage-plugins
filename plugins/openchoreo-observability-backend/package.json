@@ -17,7 +17,7 @@
   },
   "backstage": {
     "role": "backend-plugin",
-    "pluginId": "openchoreo-observability-backend",
+    "pluginId": "openriti-observability-backend",
     "pluginPackages": [
       "@openchoreo/backstage-plugin-openchoreo-observability-backend"
     ]

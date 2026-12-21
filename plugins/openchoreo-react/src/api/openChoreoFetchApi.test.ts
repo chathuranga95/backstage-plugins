@@ -2,7 +2,7 @@ import { OpenChoreoScopedFetchApi } from './openChoreoFetchApi';
 import type { OpenChoreoTokenApi } from './openChoreoTokenApiRef';
 
 const BACKEND = 'http://localhost:7007';
-const OPENCHOREO_URL = `${BACKEND}/api/openchoreo/component`;
+const OPENCHOREO_URL = `${BACKEND}/api/openriti/component`;
 
 const baseFetch = jest.fn();
 const baseFetchApi = { fetch: baseFetch };
@@ -49,7 +49,7 @@ describe('OpenChoreoScopedFetchApi', () => {
   });
 
   it('resolves a relative URL against the backend and still attaches the token', async () => {
-    await createApi().fetch('/api/openchoreo/component');
+    await createApi().fetch('/api/openriti/component');
 
     expect(headersOf().get('x-openchoreo-token')).toBe('idp-token');
   });
@@ -80,7 +80,7 @@ describe('OpenChoreoScopedFetchApi', () => {
     });
 
     it('does not send the token to another port on the same host', async () => {
-      await createApi().fetch('http://localhost:9999/api/openchoreo/component');
+      await createApi().fetch('http://localhost:9999/api/openriti/component');
 
       expect(headersOf().has('x-openchoreo-token')).toBe(false);
     });

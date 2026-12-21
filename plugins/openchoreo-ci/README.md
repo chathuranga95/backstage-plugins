@@ -20,7 +20,7 @@ yarn workspace backend add \
 ```
 
 Both backends are required. The tab triggers builds through the CI backend, but reads
-the builds list and creates workflow runs through `openchoreo-workflows-backend`, so
+the builds list and creates workflow runs through `openriti-workflows-backend`, so
 installing only the CI backend leaves the tab unable to load.
 
 **Full setup instructions**:

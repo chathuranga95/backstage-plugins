@@ -249,7 +249,7 @@ export function useCostInsights(
             ? uniqueScopes[0]
             : undefined;
         if (singleComponent && recommendations.length > 0) {
-          const openchoreoBaseUrl = await discovery.getBaseUrl('openchoreo');
+          const openchoreoBaseUrl = await discovery.getBaseUrl('openriti');
           const infoByEnv = await fetchBindingInfoByEnv({
             openchoreoBaseUrl,
             fetchApi,

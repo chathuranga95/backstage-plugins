@@ -40,7 +40,7 @@ export const useDataPlaneNetPolProvider = (
     ],
     async () => {
       const baseUrl = await discoveryApi.getBaseUrl(
-        'openchoreo-observability-backend',
+        'openriti-observability-backend',
       );
       const params = new URLSearchParams({
         namespaceName: namespaceName!,

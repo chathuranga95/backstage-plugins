@@ -21,7 +21,7 @@ const POINTER = {
   memoryLimit: '/spec/componentTypeEnvironmentConfigs/resources/limits/memory',
 } as const;
 
-/** One release binding as returned by `GET /api/openchoreo/release-bindings`. */
+/** One release binding as returned by `GET /api/openriti/release-bindings`. */
 interface ReleaseBindingListItem {
   name: string;
   environment: string;

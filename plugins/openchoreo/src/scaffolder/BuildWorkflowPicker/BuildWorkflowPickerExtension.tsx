@@ -141,7 +141,7 @@ export const BuildWorkflowPicker = ({
       setError(null);
 
       try {
-        const baseUrl = await discoveryApi.getBaseUrl('openchoreo-ci-backend');
+        const baseUrl = await discoveryApi.getBaseUrl('openriti-ci-backend');
 
         // Extract namespace name if it's in entity reference format
         const extractNsName = (fullNsName: string): string => {

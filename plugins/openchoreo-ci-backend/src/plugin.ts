@@ -18,7 +18,7 @@ import { WorkflowService } from './services/WorkflowService';
  * @public
  */
 export const openchoreoCiBackendPlugin = createBackendPlugin({
-  pluginId: 'openchoreo-ci-backend',
+  pluginId: 'openriti-ci-backend',
   register(env) {
     env.registerInit({
       deps: {

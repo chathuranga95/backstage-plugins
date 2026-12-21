@@ -123,7 +123,7 @@ export function useWirelogsStream({
 
     (async () => {
       try {
-        const baseUrl = await discovery.getBaseUrl('openchoreo');
+        const baseUrl = await discovery.getBaseUrl('openriti');
         const url = new URL(`${baseUrl}/wirelogs/stream`);
         url.searchParams.set('namespaceName', namespaceName);
         url.searchParams.set('projectName', projectName);

@@ -82,7 +82,7 @@ export const useProjectEnvironments = (
           return { environments: [], status: 'ok' };
         }
 
-        const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+        const baseUrl = await discoveryApi.getBaseUrl('openriti');
         const params = new URLSearchParams({ projectName, namespaceName });
         const res = await fetchApi.fetch(
           `${baseUrl}/deployment-pipeline?${params.toString()}`,

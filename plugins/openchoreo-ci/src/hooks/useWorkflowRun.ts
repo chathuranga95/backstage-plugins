@@ -47,7 +47,7 @@ export function useWorkflowRun(runName?: string): UseWorkflowRunResult {
       async () => {
         const { componentName, projectName, namespaceName } =
           await getEntityDetails();
-        const baseUrl = await discoveryApi.getBaseUrl('openchoreo-ci-backend');
+        const baseUrl = await discoveryApi.getBaseUrl('openriti-ci-backend');
 
         const response = await fetchApi.fetch(
           `${baseUrl}/workflow-run?componentName=${encodeURIComponent(

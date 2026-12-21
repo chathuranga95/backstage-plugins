@@ -103,7 +103,7 @@ describe('useWorkflowRun', () => {
     await waitFor(() => expect(mockFetchApi.fetch).toHaveBeenCalled());
 
     expect(mockDiscoveryApi.getBaseUrl).toHaveBeenCalledWith(
-      'openchoreo-ci-backend',
+      'openriti-ci-backend',
     );
     const url = mockFetchApi.fetch.mock.calls[0][0] as string;
     expect(url).toContain('/workflow-run?');

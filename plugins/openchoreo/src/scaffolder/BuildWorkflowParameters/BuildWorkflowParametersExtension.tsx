@@ -149,8 +149,8 @@ export const BuildWorkflowParameters = ({
         // - ClusterWorkflow schemas come from openchoreo-ci-backend
         const backendId =
           selectedWorkflowKind === 'ClusterWorkflow'
-            ? 'openchoreo-ci-backend'
-            : 'openchoreo-workflows-backend';
+            ? 'openriti-ci-backend'
+            : 'openriti-workflows-backend';
 
         const baseUrl = await discoveryApi.getBaseUrl(backendId);
 

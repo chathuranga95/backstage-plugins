@@ -60,9 +60,7 @@ function errorResponse(status: number, statusText: string, body = '') {
 }
 
 function makeApis() {
-  const getBaseUrl = jest
-    .fn()
-    .mockResolvedValue('http://backend/api/openchoreo');
+  const getBaseUrl = jest.fn().mockResolvedValue('http://backend/api/openriti');
   const fetch = jest.fn();
   (useApi as jest.Mock).mockImplementation(ref => {
     if (ref === discoveryApiRef) return { getBaseUrl };
@@ -116,8 +114,8 @@ describe('useWirelogsStream', () => {
     // immediately, then the stream ends and the hook transitions to closed.
     await waitFor(() => expect(result.current.error).toBe('boom'));
 
-    // URL params include the openchoreo discovery base + all required params.
-    expect(getBaseUrl).toHaveBeenCalledWith('openchoreo');
+    // URL params include the openriti discovery base + all required params.
+    expect(getBaseUrl).toHaveBeenCalledWith('openriti');
     const calledUrl = fetch.mock.calls[0][0] as string;
     expect(calledUrl).toContain('/wirelogs/stream');
     expect(calledUrl).toContain('namespaceName=ns');

@@ -197,7 +197,7 @@ export const Workflows = () => {
       const { componentName, projectName, namespaceName } =
         await getEntityDetails();
       const baseUrl = await discoveryApi.getBaseUrl(
-        'openchoreo-workflows-backend',
+        'openriti-workflows-backend',
       );
 
       const workflow = workflowData.componentDetails?.componentWorkflow;
@@ -256,7 +256,7 @@ export const Workflows = () => {
         const { componentName, projectName, namespaceName } =
           await getEntityDetails();
         const baseUrl = await discoveryApi.getBaseUrl(
-          'openchoreo-workflows-backend',
+          'openriti-workflows-backend',
         );
 
         const workflow = workflowData.componentDetails?.componentWorkflow;

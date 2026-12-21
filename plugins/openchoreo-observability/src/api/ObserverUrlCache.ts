@@ -40,7 +40,7 @@ export class ObserverUrlCache {
     }
 
     const baseUrl = await this.discoveryApi.getBaseUrl(
-      'openchoreo-observability-backend',
+      'openriti-observability-backend',
     );
     const response = await this.fetchApi.fetch(
       `${baseUrl}/resolve-platform-urls`,
@@ -110,7 +110,7 @@ export class ObserverUrlCache {
     cacheKey: string,
   ): Promise<ResolvedUrls> {
     const baseUrl = await this.discoveryApi.getBaseUrl(
-      'openchoreo-observability-backend',
+      'openriti-observability-backend',
     );
     const url = new URL(`${baseUrl}/resolve-urls`);
     url.searchParams.set('namespaceName', namespaceName);

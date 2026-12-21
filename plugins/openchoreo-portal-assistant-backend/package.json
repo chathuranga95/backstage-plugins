@@ -17,7 +17,7 @@
   },
   "backstage": {
     "role": "backend-plugin",
-    "pluginId": "openchoreo-portal-assistant-backend",
+    "pluginId": "openriti-portal-assistant-backend",
     "pluginPackages": [
       "@openchoreo/backstage-plugin-openchoreo-portal-assistant-backend"
     ]

@@ -26,7 +26,7 @@ export class GenericWorkflowsClient implements GenericWorkflowsClientApi {
     },
   ): Promise<T> {
     const baseUrl = await this.discovery.getBaseUrl(
-      'openchoreo-workflows-backend',
+      'openriti-workflows-backend',
     );
     const url = new URL(`${baseUrl}${endpoint}`);
 

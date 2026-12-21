@@ -118,7 +118,7 @@ export const EditTraitDialog: React.FC<EditTraitDialogProps> = ({
       setError(null);
 
       try {
-        const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+        const baseUrl = await discoveryApi.getBaseUrl('openriti');
 
         const schemaUrl =
           (trait.kind ?? 'Trait') === 'ClusterTrait'

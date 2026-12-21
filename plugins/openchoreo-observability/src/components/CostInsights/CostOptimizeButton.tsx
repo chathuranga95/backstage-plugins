@@ -115,8 +115,8 @@ export const CostOptimizeButton = ({
     setErrorMsg('');
     try {
       const [observabilityBaseUrl, openchoreoBaseUrl] = await Promise.all([
-        discovery.getBaseUrl('openchoreo-observability-backend'),
-        discovery.getBaseUrl('openchoreo'),
+        discovery.getBaseUrl('openriti-observability-backend'),
+        discovery.getBaseUrl('openriti'),
       ]);
 
       const releaseBinding = await resolveReleaseBindingName({

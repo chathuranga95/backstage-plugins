@@ -32,7 +32,7 @@ describe('plugin', () => {
     });
 
     const response = await request(server)
-      .get('/api/openchoreo-observability-backend/resolve-urls')
+      .get('/api/openriti-observability-backend/resolve-urls')
       .query({ namespaceName: 'org-1', environmentName: 'dev' });
     expect(response.status).toBe(200);
     expect(response.body).toEqual({
@@ -64,7 +64,7 @@ describe('plugin', () => {
     });
 
     const response = await request(server)
-      .get('/api/openchoreo-observability-backend/resolve-urls')
+      .get('/api/openriti-observability-backend/resolve-urls')
       .query({ namespaceName: 'org-1', environmentName: 'dev' });
     expect(response.status).toBe(500);
     expect(response.body).toMatchObject({
@@ -95,7 +95,7 @@ describe('plugin', () => {
     });
 
     const response = await request(server)
-      .get('/api/openchoreo-observability-backend/resolve-urls')
+      .get('/api/openriti-observability-backend/resolve-urls')
       .query({ namespaceName: 'org-1', environmentName: 'dev' });
     expect(response.status).toBe(404);
     expect(response.body).toMatchObject({

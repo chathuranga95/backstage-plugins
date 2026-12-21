@@ -47,7 +47,7 @@ import {
  * @public
  */
 export const choreoPlugin = createBackendPlugin({
-  pluginId: 'openchoreo',
+  pluginId: 'openriti',
   register(env) {
     env.registerInit({
       deps: {

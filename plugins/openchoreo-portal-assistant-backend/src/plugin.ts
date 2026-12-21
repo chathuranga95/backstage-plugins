@@ -23,7 +23,7 @@ import { createRouter } from './router';
  * defeat the streaming protocol and risk OOM on long turns).
  */
 export const openchoreoPortalAssistantBackendPlugin = createBackendPlugin({
-  pluginId: 'openchoreo-portal-assistant-backend',
+  pluginId: 'openriti-portal-assistant-backend',
   register(env) {
     env.registerInit({
       deps: {

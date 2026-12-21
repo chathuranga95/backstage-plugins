@@ -40,7 +40,7 @@ export const openchoreoNamespacedResourceRef = createPermissionResourceRef<
   Entity,
   {}
 >().with({
-  pluginId: 'openchoreo',
+  pluginId: 'openriti',
   resourceType: OPENCHOREO_RESOURCE_TYPE_NAMESPACED_RESOURCE,
 });
 

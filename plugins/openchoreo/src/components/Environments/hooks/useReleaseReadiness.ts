@@ -69,7 +69,7 @@ export const useReleaseReadiness = (
       if (!projectName || !namespaceName || !componentName) {
         return [];
       }
-      const baseUrl = await discovery.getBaseUrl('openchoreo');
+      const baseUrl = await discovery.getBaseUrl('openriti');
       // Only this line's builds count: a line's workload comes from its own builds.
       const params = new URLSearchParams({
         componentName,

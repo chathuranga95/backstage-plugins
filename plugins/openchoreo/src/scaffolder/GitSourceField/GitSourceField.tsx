@@ -231,7 +231,7 @@ export const GitSourceField = ({
     setSecretsError(null);
 
     try {
-      const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+      const baseUrl = await discoveryApi.getBaseUrl('openriti');
       const response = await fetchApi.fetch(
         `${baseUrl}/secrets?namespaceName=${encodeURIComponent(nsName)}`,
       );
@@ -318,7 +318,7 @@ export const GitSourceField = ({
     }
 
     try {
-      const baseUrl = await discoveryApi.getBaseUrl('openchoreo');
+      const baseUrl = await discoveryApi.getBaseUrl('openriti');
 
       // Build the K8s Secret data map for the chosen auth type.
       let k8sSecretType: string;

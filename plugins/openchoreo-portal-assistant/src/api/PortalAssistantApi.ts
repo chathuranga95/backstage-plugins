@@ -378,9 +378,9 @@ export const portalAssistantApiRef = createApiRef<PortalAssistantApi>({
 
 /**
  * PortalAssistantClient calls the portal-assistant service via the
- * ``openchoreo-portal-assistant-backend`` Backstage backend plugin (a
+ * ``openriti-portal-assistant-backend`` Backstage backend plugin (a
  * thin forwarder that streams ndjson upstream → response). The plugin
- * mounts at ``/api/openchoreo-portal-assistant-backend`` on the
+ * mounts at ``/api/openriti-portal-assistant-backend`` on the
  * Backstage backend and forwards each call to the configured
  * portal-assistant URL.
  *
@@ -396,7 +396,7 @@ export const portalAssistantApiRef = createApiRef<PortalAssistantApi>({
  * scope enrichment, multi-backend routing) without changing the
  * frontend.
  *
- * Discovery resolves to ``http://localhost:7007/api/openchoreo-portal-assistant-backend``
+ * Discovery resolves to ``http://localhost:7007/api/openriti-portal-assistant-backend``
  * in dev or the in-cluster Backstage backend URL in deployment.
  */
 export class PortalAssistantClient implements PortalAssistantApi {
@@ -436,7 +436,7 @@ export class PortalAssistantClient implements PortalAssistantApi {
     signal?: AbortSignal,
   ): Promise<void> {
     const base = await this.discoveryApi.getBaseUrl(
-      'openchoreo-portal-assistant-backend',
+      'openriti-portal-assistant-backend',
     );
     const url = `${base}/api/v1alpha1/portal-assistant/chat`;
 
@@ -505,7 +505,7 @@ export class PortalAssistantClient implements PortalAssistantApi {
 
   async warmup(): Promise<void> {
     const base = await this.discoveryApi.getBaseUrl(
-      'openchoreo-portal-assistant-backend',
+      'openriti-portal-assistant-backend',
     );
     const url = `${base}/api/v1alpha1/portal-assistant/warmup`;
 
@@ -528,7 +528,7 @@ export class PortalAssistantClient implements PortalAssistantApi {
     applyTexts: boolean,
   ): Promise<ConfirmResult> {
     const base = await this.discoveryApi.getBaseUrl(
-      'openchoreo-portal-assistant-backend',
+      'openriti-portal-assistant-backend',
     );
     const response = await this.fetchApi.fetch(
       `${base}/api/v1alpha1/portal-assistant/chat/confirm`,
