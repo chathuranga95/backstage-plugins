@@ -52,7 +52,7 @@
 - d1eaac7: Map the `proto` endpoint schema type to the `grpc` API type.
   `occ` records gRPC schemas as `proto`, so gRPC APIs created from a workload
   descriptor were missing the gRPC type in the catalog.
-- 9ea1c9f: Rename OpenRiti to OpenRiti in user-visible text and show the new OpenRiti logo: the default brand name (sidebar wordmark and sign-in card), the sign-in provider title, the platform version card, scaffolder action and step names, Tech Insights fact titles, permission rule descriptions, create-portal output, package descriptions and READMEs. `OpenRitiIcon` now draws the OpenRiti icon (brand blue in light mode, white in dark mode); the portal favicons and app icons use the new logo. Package names, plugin ids, permission names and scaffolder action ids are unchanged, and log and error messages still say OpenRiti. Set `app.branding.name` to keep the old wordmark.
+- 9ea1c9f: Rename OpenChoreo to OpenRiti in user-visible text and show the new OpenRiti logo: the default brand name (sidebar wordmark and sign-in card), the sign-in provider title, the platform version card, scaffolder action and step names, Tech Insights fact titles, permission rule descriptions, create-portal output, package descriptions and READMEs. `OpenRitiIcon` now draws the OpenRiti icon (brand blue in light mode, white in dark mode); the portal favicons and app icons use the new logo. Set `app.branding.name` to keep the old wordmark.
 - Updated dependencies [475f7c8]
 - Updated dependencies [7e831f0]
 - Updated dependencies [ab8a71c]
